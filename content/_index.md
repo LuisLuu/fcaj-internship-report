@@ -12,21 +12,21 @@ chapter: false
 ### Student Information:
 &emsp; **Full Name:** Luu Truong The Quyen
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Phone Number:** 0916095158 
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** quyenluu223@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** Greenwich University
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** OJT2_FA26
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship Duration:** From 01/11/2026 to 31/12/2026
 
 ![Your profile picture](/images/avatar.png)
 
