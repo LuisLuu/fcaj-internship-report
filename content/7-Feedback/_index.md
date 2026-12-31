@@ -1,47 +1,53 @@
 ---
 title: "Sharing and Feedback"
-date: 2024-01-01
+date: 2026-12-30
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+**1. Working Environment**
+An open, builder-focused environment centered on real AWS architectures, Git workflows, and collaborative issue tracking in Linear and GitHub.
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+**2. Support from Mentor / Team Admin**
+Clear program milestones, structured reporting expectations, and room for teams to make independent architecture decisions instead of following rigid step-by-step scripts.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**3. Relevance of Work to Academic Major**
+Directly connected core IT fundamentals (databases, networking, and web architecture) with production cloud engineering — Terraform IaC, IAM least privilege, private RDS, and automated HTTPS deployments.
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+**4. Learning & Skill Development Opportunities**
+Strong hands-on growth in operational discipline: zero-SSH management via SSM Session Manager, 7-day CloudWatch JSON logging, OAuth 2.0 callback wiring, cost-safe teardown habits, and writing reproducible workshops.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+**5. Program Culture & Team Spirit**
+Practical, supportive peer culture where teammates stepped up during UAT rounds and deployment debugging to ship a working system together.
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+**6. Internship Policies / Structure**
+Flexible, remote-friendly structure that made it practical to participate and deliver Project V while managing outside work commitments, while still holding a clear bar on final technical deliverables (Worklog, Proposal, and Workshop).
 
 ---
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+
+- **What did you find most satisfying during your internship?**
+  Completing the live end-to-end AWS rehearsal for Project V — watching Terraform spin up the entire Singapore stack, serve HTTPS via Caddy without opening SSH port 22, stream JSON logs to CloudWatch, and tear back down cleanly to $0.00/month.
+
+- **What do you think the program should improve for future interns?**
+  Updating the official Hugo report template for newer Hugo versions (fixing deprecated config and template syntax, broken default relative links, and duplicate front-matter weights) would save students hours of formatting troubleshooting. Adding a brief starter checklist on common AWS Free Tier billing traps, such as idle Elastic IPs and leftover RDS snapshots, would also help.
+
+- **If recommending to a friend, would you suggest they intern here? Why or why not?**
+  Yes, especially for IT students who want real cloud deployment experience instead of theory slides. You walk away with a live portfolio project, real AWS troubleshooting scars, and practical IaC habits.
 
 ---
 
 ### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+
+- **Do you have any suggestions to improve the internship experience?**
+  Maintain a modern, tested Hugo report starter repository and consider an optional IaC/Terraform workshop track alongside AWS Console labs so teams can practice reproducible deployments earlier.
+
+- **Would you like to continue engaging with this program in the future?**
+  Yes — I plan to stay active in the AWS Study Group community, continue refining Project V, and share lessons learned from cloud-native deployments.
+
+- **Any other comments (free sharing):**
+  Thank you to the FCAJ mentors, admins, and my Project V teammates for a demanding but genuinely worthwhile sprint that pushed me from local prototypes to real AWS operations.

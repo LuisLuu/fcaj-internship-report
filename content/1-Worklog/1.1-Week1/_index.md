@@ -1,57 +1,29 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-12-30
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Align with the FCAJ team on Project V's core problem statement, target users, and functional scope.
+* Translate the project overview into structured user stories for sprint tracking in Linear.
+* Draft the initial AWS system architecture mapping frontend, backend, database, and external LLM APIs.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 (Mon) | - Onboarded to the FCAJ team workspace <br> - Reviewed internship deliverables and reporting guidelines <br> - Set up Linear for team issue tracking | 2026-11-02 | 2026-11-02 | FCAJ Internship Guidelines / Linear |
+| 3–4 (Tue–Wed) | - **WCM-5:** Defined Project V's core idea, goals, capabilities, and target users <br> - Kicked off **WCM-6** (user stories) <br> - Opened **WCM-10** and **WCM-13** in Linear | 2026-11-03 | 2026-11-04 | Linear Sprint Backlog |
+| 5–6 (Thu–Fri) | - **WCM-6:** Completed user stories covering: <br>&emsp; + Multi-provider AI chat <br>&emsp; + Document retrieval (RAG) <br>&emsp; + User key management <br> - Started drafting the system architecture diagram (**WCM-10**) | 2026-11-05 | 2026-11-06 | Linear (**WCM-6**, **WCM-10**) |
+| 7 / Sun (Sat–Sun) | - **WCM-10:** Finalized the initial AWS System Architecture Diagram mapping: <br>&emsp; + React frontend and Node.js backend <br>&emsp; + PostgreSQL RDS database and S3 storage <br>&emsp; + External AI API boundaries | 2026-11-07 | 2026-11-08 | AWS Architecture Center / Draw.io |
 
 ### Week 1 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Locked down Project V's core concept, target audience, and MVP scope (**WCM-5**).
+* Delivered a concrete set of end-user stories in Linear to anchor upcoming backend and frontend sprints (**WCM-6**).
+* Produced the initial AWS System Architecture blueprint (**WCM-10**), giving the team a shared map of compute, database, storage, and external LLM boundaries.
+* Opened repository and Git workflow planning (**WCM-13**) ready for Week 2 sign-off.

@@ -1,126 +1,39 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-12-30
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
+# Summary Report: Cloud Mastery x FCAJ — CloudOps Workshop (December 12, 2026)
+
+### Attendance Transparency Note
+
+{{% notice note %}}
+This event used a two-stage sign-up process. I completed Stage 1 registration and did not attend on-site at Bitexco; per a verbal announcement shared with the cohort by an AWS/FCAJ organizer, students who completed Stage 1 registration were still marked as attended. To make sure I still gained the technical value, I reviewed the official FCAJ event recap and mapped the four CloudOps sessions to Project V's AWS architecture.
 {{% /notice %}}
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### Event Details
 
-### Event Objectives
+- **Organizer:** FPT University x First Cloud AI Journey (FCAJ)
+- **Date:** December 12, 2026
+- **Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City (on-site venue; reviewed via official recap)
+- **MC:** Xuan An
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+### Speakers & Four Core CloudOps Sessions
 
-### Speakers
+1. **From Secure Code to Safe Release — Duy Khanh (NAB):** Covered enterprise CloudOps practices, Shift-Left Security (integrating Snyk vulnerability scanning early in the coding workflow), and zero-downtime release strategies (Rolling, Blue/Green, and Canary deployments paired with Feature Flags).
+2. **Build, Heal, Break: The Journey Toward Autonomous Cloud Operations on AWS — Phuc Khang (FCAJ Member):** Addressed manual CloudOps bottlenecks through full-lifecycle automation: Build (Backstage self-service portals and ephemeral environments per Pull Request), Break (controlled Chaos Engineering with AWS FIS), and Heal (closed-loop self-healing moving toward Agentic Ops).
+3. **VPC Peering & Transit Gateway: Connecting the Sky — Le Luc (LPC Co., Ltd) & Duy Khiem (Styl Solutions):** Examined strict multi-account banking network separation, comparing direct VPC Peering vs. AWS Transit Gateway alongside Inspection VPCs and Hybrid Cloud links (VPN and Direct Connect) to balance security against cost.
+4. **Collapse or Survive: When an Availability Zone (AZ) Goes Down — Do Hoang Hieu (LPC Co., Ltd):** Explained why theoretically Multi-AZ designs still break in practice, covering Gray Failures, RTO/RPO/SLO metrics, Static Stability, and rapid traffic mitigation with AWS ARC Zonal Shift.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+The workshop closed with an interactive team trivia game (**Dong Long Diet Boss**) built internally by the FCAJ team for nearly 200 participating students.
 
-### Key Highlights
+### Applying Takeaways to Project V
 
-#### Identifying the drawbacks of legacy application architecture
+Reviewing the four CloudOps sessions reinforced several engineering decisions we made while hardening **Project V** in Weeks 8 and 9:
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
-
-#### Transitioning to modern application architecture – Microservices
-
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
-
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
-
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+- **Shift-Left Security and Safe Releases:** Aligned closely with our pre-cutover gitleaks secret scans, 53-test GitHub Actions CI gate, immutable GHCR image tags, and zero-SSH SSM Run Command rollouts.
+- **Autonomous CloudOps:** Directly validated our move away from manual AWS Console setup toward reproducible Terraform IaC and zero-touch SSM Parameter Store bootstrapping so any environment spins up identically.
+- **Networking Separation and AZ Failure Trade-Offs:** Clarified the boundary in Project V's architecture — keeping Single-AZ RDS behind strict security-group chaining to preserve our $0.00 demo-teardown mode, while adding opt-in **production_mode** safeguards (7-day RDS backups, final snapshots, and deletion protection) and marking Multi-AZ failover as a future production upgrade path.

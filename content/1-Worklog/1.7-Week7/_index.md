@@ -1,57 +1,28 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-12-30
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 7 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Upgrade Project V's routing engine with free-vs-premium tier routing, latency/TTFT telemetry, tier-aware quota gating, and AbortSignal stream cancellation.
+* Ship real multi-subtask graph execution, Supervisor routing rationale, Orchestrator Decision SSE streaming, and the Decision Inspector and Usage Governance UI.
+* Organize the server test suite and launch a GitHub Actions CI smoke pipeline.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2–5 (Mon–Thu) | - Scoped Wave 3 and Wave 4 backend and UI hardening backlog from Week 6 walkthrough notes <br> - Aligned model tier maps, quota guardrails, and HITL reload recovery before implementation | 2026-12-14 | 2026-12-17 | Linear Sprint Backlog |
+| 6 (Fri) | - **WCM-75:** Verified pending_actions hydration on session reload and fixed the port mismatch in test-wcm35-approval-http.mjs <br> - **WCM-70:** Recorded latency_ms and ttft_ms across the Supervisor and specialist agents (architectAgent.js, retrievalAgent.js) | 2026-12-18 | 2026-12-18 | Linear (**WCM-70**, **WCM-75**) |
+| 7 (Sat) | - **WCM-68 & WCM-69:** Wired free-vs-premium model tier routing (TIER_PROVIDER_MODELS) and enforced tier-aware live chat quota gating in quotaGuard.js <br> - **WCM-72 & WCM-71:** Propagated AbortSignal to upstream provider streams and added budget overrun warnings, Markdown rendering, and HITL trace persistence <br> - **WCM-73 & WCM-74:** Hardened BYOK Key Ring input validation and error UX; cleaned placeholder files, synced runbook routes, and completed Docker release sign-off | 2026-12-19 | 2026-12-19 | Linear (**WCM-68** – **WCM-74**) |
+| Sun | - **WCM-57 & WCM-76:** Completed resumable HITL session hydration, organized test scripts under server/tests/ with npm test, moved DEMO_RUNBOOK.md to docs/, and added the GitHub Actions CI smoke pipeline <br> - **WCM-77, WCM-78 & WCM-79:** Added Supervisor routing rationale, bounded prompt splitting, multi-subtask graph execution, and orchestrator_decision SSE streaming with persistence <br> - **WCM-80 & WCM-81:** Built the collapsible OrchestratorDecisionCard UI and per-model free-vs-premium usage governance views | 2026-12-20 | 2026-12-20 | GitHub Actions & LangGraph Docs |
 
 ### Week 7 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Delivered full task-to-model tier routing, quota gating, latency and TTFT telemetry, and clean AbortSignal stream cancellation (**WCM-68** through **WCM-73**).
+* Upgraded the AI engine to explain routing rationale, execute multi-subtask plans, and stream orchestrator decisions straight into a collapsible UI inspector alongside free-vs-premium usage governance views (**WCM-77** through **WCM-81**).
+* Locked in reload-safe HITL state recovery and an automated GitHub Actions CI smoke suite (**WCM-57**, **WCM-74**, **WCM-75**, **WCM-76**).

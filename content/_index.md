@@ -28,7 +28,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 01/11/2026 to 31/12/2026
 
-![Your profile picture](/images/avatar.png)
+<img src="/fcaj-internship-report/images/avatar.png" alt="Profile picture" width="250">
 
 ### Report Content
 

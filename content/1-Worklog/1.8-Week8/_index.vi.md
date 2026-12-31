@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
-weight: 1
+date: 2026-12-30
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu Tuần 8:
 
-### Mục tiêu tuần 8:
-
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Thay thế cơ chế đăng nhập demo bằng Google và GitHub OAuth 2.0 thực tế, đồng thời trau chuốt luồng hướng dẫn người dùng mới, thông báo duyệt HITL dễ hiểu và tùy chọn ưu tiên định tuyến.
+* Thực hiện hai vòng kiểm thử chấp nhận người dùng đầu cuối (UAT) cùng cả nhóm, xử lý các lỗi phát sinh và hoàn thành rà soát bảo mật tiền cutover.
+* Thực thi đợt cutover production đầu tiên lên AWS (Amazon EC2 t3.micro, Amazon RDS Single-AZ nội bộ có pgvector, Amazon S3 riêng tư, Caddy HTTPS và các tuyến callback OAuth).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| Thứ 2 | - **WCM-82:** Cài đặt luồng Google và GitHub OAuth 2.0 Authorization Code kèm CSRF state/PKCE và cổng đăng nhập gọn gàng <br> - **WCM-83 & WCM-84:** Xây dựng trải nghiệm hướng dẫn 60 giây đầu tiên, chỉnh sửa nội dung thư viện và khung soạn thảo bằng ngôn ngữ tự nhiên, đồng thời viết lại thông báo phê duyệt HITL <br> - **WCM-85 & WCM-86:** Bổ sung chỉ số nổi bật Premium tokens saved today, công tắc Developer Mode và ba chế độ ưu tiên định tuyến thực tế Balanced, Cost-Saver và Quality-First | 2026-12-21 | 2026-12-21 | Chuẩn OAuth 2.0 RFC / Linear (**WCM-82** – **WCM-86**) |
+| Thứ 3 | - **WCM-87:** Chủ trì vòng 1 kiểm thử UAT đầu cuối cùng cả nhóm và rà soát điểm vướng trải nghiệm <br> - **WCM-88, WCM-89 & WCM-90:** Sửa lỗi trạng thái HITL Downgrade/409, lỗi failover 503, định tuyến nhận biết tài liệu, đồng bộ Office/Progression khi tải lại trang, bố cục di động và lỗi khởi chạy container web trên Docker (@tailwindcss/vite) <br> - **WCM-91 & WCM-92:** Hoàn tất kiểm tra bảo mật tiền cutover (gitleaks sạch, 26/26 bộ test server đạt, gắn tag v0.9-pre-aws-handoff) và dựng ngăn xếp container tĩnh cho production với Caddy | 2026-12-22 | 2026-12-22 | Linear (**WCM-87** – **WCM-92**) / gitleaks |
+| Thứ 4–Thứ 5 | - **WCM-99, WCM-100, WCM-101 & WCM-102:** Chạy vòng 2 kiểm thử thực tế cùng nhóm, sửa lỗi HTTP 500 khi tải tệp và tăng khả năng chịu lỗi khi mất kết nối DB tạm thời, áp dụng thứ tự ưu tiên khóa BYOK từ KeyRing người dùng xuyên suốt chat, định tuyến cùng RAG embedding, và trau chuốt trích dẫn RAG thực tế <br> - **WCM-94, WCM-95 & WCM-96:** Thiết lập cảnh báo AWS Budget ở mức $5, tạo bucket Amazon S3 riêng tư, EC2 IAM instance profile, các Security Group, Amazon RDS PostgreSQL Single-AZ nội bộ (pgvector), Amazon EC2 t3.micro kèm 2 GB swap và triển khai Caddy HTTPS <br> - **WCM-97 & WCM-98:** Nối các callback HTTPS production cho Google/GitHub OAuth, hoàn tất kiểm thử smoke trực tiếp trên máy tính cùng di động, quay video demo dự phòng dài 5 phút và kiểm chứng quy trình dọn dẹp tài nguyên | 2026-12-23 | 2026-12-24 | Tài liệu AWS EC2, RDS, S3 & Caddy |
+| Thứ 6–Thứ 7 | - Rút kinh nghiệm vận hành từ đợt cutover đầu tiên: <br>&emsp; + Sai lệch cấu hình khi dựng tay EC2 và rủi ro mở cổng SSH <br>&emsp; + Thời gian build Docker trực tiếp trên t3.micro bị chậm <br> - Lên phạm vi cho Tuần 9 chuyển sang ảnh dựng sẵn trên GHCR, Terraform IaC, SSM Parameter Store và CloudWatch Logs | 2026-12-25 | 2026-12-26 | Tài liệu AWS Systems Manager & Terraform |
 
-### Kết quả đạt được tuần 8:
+### Kết quả đạt được Tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Bàn giao xác thực Google và GitHub OAuth 2.0 thực tế, trải nghiệm duyệt HITL rõ ràng và thứ tự ưu tiên BYOK lai đã kiểm chứng qua hai vòng UAT đầy đủ cùng nhóm (**WCM-82** đến **WCM-90**, **WCM-99** đến **WCM-102**).
+* Vượt qua rà soát bảo mật tiền cutover (gitleaks sạch, 26/26 bộ test server đạt, gắn tag v0.9-pre-aws-handoff) và hoàn thiện ngăn xếp container tĩnh chạy Caddy (**WCM-91**, **WCM-92**).
+* Hoàn tất đợt triển khai HTTPS trực tiếp đầu tiên của Project V trên AWS tại ap-southeast-1 với chốt chặn ngân sách, callback OAuth, kiểm thử smoke trên máy tính lẫn di động và quy trình dọn dẹp sạch (**WCM-94** đến **WCM-98**).
